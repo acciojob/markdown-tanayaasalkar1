@@ -1,6 +1,7 @@
 
 import React, { useState, useEffect } from 'react';
 import MarkdownEditor from './MarkdownEditor.jsx';
+import './styles/App.css'
 
 function App() {
     const [textarea, setTextarea] = useState("");
